@@ -54,15 +54,15 @@ export default function LandingPage() {
           testimonials={[
             {
               name: "Alex Chen",              handle: "Professional Trader",              testimonial: "CryptoVault transformed how I manage my portfolio. The security is unmatched and execution is lightning-fast.",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-headshot-of-a-satisfied-cry-1773023818421-93c1e6c4.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-headshot-of-a-satisfied-cry-1773023818421-93c1e6c4.png?_wi=1"
             },
             {
               name: "Sarah Johnson",              handle: "Blockchain Developer",              testimonial: "The API integration is seamless. Perfect for building sophisticated trading bots and applications.",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/portrait-of-a-blockchain-developer-or-te-1773023818181-7057c911.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/portrait-of-a-blockchain-developer-or-te-1773023818181-7057c911.png?_wi=1"
             },
             {
               name: "Marcus Williams",              handle: "Crypto Investor",              testimonial: "Best platform for serious traders. The tools and analytics give me complete control over my assets.",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-photo-of-a-financial-adviso-1773023819976-aecb2806.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-photo-of-a-financial-adviso-1773023819976-aecb2806.png?_wi=1"
             }
           ]}
           testimonialRotationInterval={5000}
@@ -245,15 +245,15 @@ export default function LandingPage() {
           testimonials={[
             {
               id: "1",              name: "David Park",              role: "Hedge Fund Manager",              company: "Digital Capital Partners",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-headshot-of-a-satisfied-cry-1773023818421-93c1e6c4.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-headshot-of-a-satisfied-cry-1773023818421-93c1e6c4.png?_wi=2"
             },
             {
               id: "2",              name: "Elena Rossi",              role: "Crypto Entrepreneur",              company: "BlockChain Ventures",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/portrait-of-a-blockchain-developer-or-te-1773023818181-7057c911.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/portrait-of-a-blockchain-developer-or-te-1773023818181-7057c911.png?_wi=2"
             },
             {
               id: "3",              name: "James Mitchell",              role: "Trading Analyst",              company: "Quantum Finance",              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-photo-of-a-financial-adviso-1773023819976-aecb2806.png"
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3Agoc5tfwtwAOWUzRzITNvNgpHY/professional-photo-of-a-financial-adviso-1773023819976-aecb2806.png?_wi=2"
             },
             {
               id: "4",              name: "Priya Sharma",              role: "Investment Director",              company: "Global Assets Fund",              rating: 5,
